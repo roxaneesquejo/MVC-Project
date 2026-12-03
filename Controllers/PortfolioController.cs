@@ -12,6 +12,38 @@ public class PortfolioController : Controller
         return View();
     }
 
+    public IActionResult IzeahPortfolio()
+    {
+        var model = new IzeahModel
+        {
+            Interests = ["android apps", "web apps", "linux", "nix", "proxmox", "docker", "godot"],
+            TechStack =
+            [
+                new("web-related", ["HTML/CSS", "JS", "Bootstrap", "Next.js", "Tailwind"]),
+                new("languages", ["C/C++", "Python", "Java"]),
+                new("tools & data", ["PostgreSQL", "Supabase", "Git", "Linux", "Docker", "Vim/Neovim", "CI/CD"]),
+            ],
+            Projects =
+            [
+                new("Aya",
+                    "An app that helps answer the question \"saan tayo?\" using group preference-based matching algorithms.",
+                    "https://github.com/afkDen/iNet_GitHub"),
+                new("Starship",
+                    "A system that aims to solve the fractured data problem of rural schools using sms-based data collection",
+                    "https://github.com/star-ship-project/starship-web"),
+                new("PUPili",
+                    "An offline-first lagoon food database with a live interactive map utilizing b-tree lookups for its database engine",
+                    "https://github.com/izeaharquillano/pup-lagoon-app"),
+            ],
+            Experiences =
+            [
+                new("1st Runner-Up", "DOST START Hackathon", "Built and presented Starship as a backend developer"),
+                new("6th Place", "SIKAPTala DLSU Hackathon", "Presented and contributed to Aya"),
+            ],
+        };
+        return View(model);
+    }
+
     public IActionResult RoxanePortfolio()
     {
        PortfolioModel RoxanePortfolio = new PortfolioModel()
@@ -121,7 +153,7 @@ public class PortfolioController : Controller
                     name = "Split: Bill-Splitting Utility",
                     tools = ["JavaScript", "React", "Vercel"],
                     description = "Developed a single-page expense-splitting web utility using React to automate group balance calculations, in isolated charges, and individual discount deductions.",
-                    projectLink = "https://github.com/roxaneesquejo/matrix-cofactor-calculator"
+                    projectLink = "https://github.com/roxaneesquejo/bill-calculator"
                 } 
             },
         };
