@@ -120,8 +120,8 @@ public class PortfolioController : Controller
                 {
                     name = "Split: Bill-Splitting Utility",
                     tools = ["JavaScript", "React", "Vercel"],
-                    description = "Led the development of a web-based linear algebra calculator using React and TypeScript to recursively compute determinants via cofactor expansion for up to 10×10 matrices.",
-                    projectLink = "Developed a single-page expense-splitting web utility using React to automate group balance calculations, in isolated charges, and individual discount deductions."
+                    description = "Developed a single-page expense-splitting web utility using React to automate group balance calculations, in isolated charges, and individual discount deductions.",
+                    projectLink = "https://github.com/roxaneesquejo/matrix-cofactor-calculator"
                 } 
             },
         };

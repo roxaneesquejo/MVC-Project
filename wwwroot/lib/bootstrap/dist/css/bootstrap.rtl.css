@@ -313,7 +313,7 @@ dd {
   margin-right: 0;
 }
 
-blockbio {
+blockquote {
   margin: 0 0 1rem;
 }
 
@@ -686,21 +686,21 @@ progress {
   text-transform: uppercase;
 }
 
-.blockbio {
+.blockquote {
   margin-bottom: 1rem;
   font-size: 1.25rem;
 }
-.blockbio > :last-child {
+.blockquote > :last-child {
   margin-bottom: 0;
 }
 
-.blockbio-footer {
+.blockquote-footer {
   margin-top: -1rem;
   margin-bottom: 1rem;
   font-size: 0.875em;
   color: #6c757d;
 }
-.blockbio-footer::before {
+.blockquote-footer::before {
   content: "— ";
 }
 
